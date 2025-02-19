@@ -1,0 +1,14 @@
+# Puzzle wiki!
+## Updating log:
+---
+### V1 branchv1
+基本算法。
+Basic.
+### V2 branchv2
+进行修改。可以实现基本迷宫代码。
+Make changes. Basic maze code can be implemented.
+### V3 branchv3
+更改算法，并且实现了可复现性。
+The algorithm was changed and reproducibility was achieved.
+![1](https://steamuserimages-a.akamaihd.net/ugc/2304218742223573302/2D5295D47E27A5E454A13AAE906A3B1E4B36788D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+~芙芙可爱！！！~
