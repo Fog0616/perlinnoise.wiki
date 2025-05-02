@@ -1,5 +1,6 @@
 # Puzzle wiki!
 ## Updating log:
+# 比赛已结束。分支关闭
 ### V1 branchv1
 1. 基本算法。  Basic.
 ### V2 branchv2
